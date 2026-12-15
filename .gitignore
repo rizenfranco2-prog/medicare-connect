@@ -1,0 +1,11 @@
+node_modules/
+**/node_modules/
+.env
+**/.env
+.expo/
+.vs/
+dist/
+build/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

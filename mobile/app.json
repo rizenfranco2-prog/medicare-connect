@@ -1,0 +1,18 @@
+{
+    "expo": {
+        "name": "MediCare Connect",
+        "slug": "medicare-connect",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "userInterfaceStyle": "light",
+        "ios": {
+            "supportsTablet": true
+        },
+        "android": {
+            "package": "com.capstone.medicareconnect"
+        },
+        "plugins": [
+            "expo-asset"
+        ]
+    }
+}
